@@ -1,0 +1,5 @@
+.claude/
+
+# Your library, reading list and scores live on your devices, never in this public repo
+*.json
+!manifest.webmanifest
