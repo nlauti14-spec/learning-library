@@ -7,7 +7,7 @@ Works offline and can be added to a phone's Home Screen.
 
 - `index.html` - the app (it ships with an empty library)
 - `sw.js` - offline support. **Bump `VERSION` in this file whenever any file changes**, or phones keep the old copy.
-- `manifest.webmanifest`, `icons/` - Home Screen name and icon (`icons/source/icon.html` is the drawing)
+- `manifest.webmanifest`, `icons/` - Home Screen name and icon (`icons/source/icon.svg` is the drawing)
 - `fonts/` - Fraunces and Inter (SIL Open Font License), bundled so the app looks right offline
 
 ## Your library
